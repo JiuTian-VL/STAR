@@ -1,0 +1,1 @@
+{"autoencoder/recon_loss": 0.07729831084609032, "autoencoder/codebook_loss": 0.0002155662474979181, "autoencoder/pp": 1.0, "autoencoder/epoch": 200.0, "autoencoder/grad_norm": 0.22229899287223817, "_timestamp": 1735410848.020672, "_runtime": 2400.6334941387177, "_step": 99800, "_wandb": {"runtime": 2395}}
