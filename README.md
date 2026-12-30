@@ -117,7 +117,7 @@ CST autoregressively models dependencies between skill representations and predi
 
 ```text
 .
-├── 2506.03863v2.pdf
+├── [2506.03863v2.pdf](https://arxiv.org/pdf/2506.03863)
 ├── config/                  # Hydra configs for tasks, algorithms, and training
 ├── scripts/
 │   └── generate_metaworld_dataset.py
